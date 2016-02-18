@@ -25,12 +25,23 @@ Las funcionalidades con las que contará el sistema serán:
 * Botón para cerrar todas las puertas, tanto exteriores como interiores, y las ventanas.
 * Botón para saber la temperatura global por edificio.
 * Apagar las luces si no hay nadie en una habitación en un marco de tiempo (timeout).
-* Modificar el menú de los comedores de los edificios.
 
 ## Reunión del día 18-02-2016
 ### Gestión del proyecto
 * Jorge Martínez será el dueño del producto
-* Cristina Lahz se encargará del envío de las hojas de esfuerzo
+* Cristina Lahoz se encargará del envío de las hojas de esfuerzo
 
 ### Aplicación
+* Los botones de cerrar puertas, ventanas, apagar luces, etc. se podría hacer por sectores (o plantas).
+* Regular la calefacción mediante botones
+* Presencia como número de personas
+* Buscador de habitaciones dentro de edificios
+* Mostrar despachos también
+* Para cada habitación, poder modificar los elementos: apagar/encender luces, cerrar/abrir ventanas...
+* Pintar el entorno del edificio (zonas de parking...)
+* Mostrar todas las capas desde el principio
+* Escalar la información (desde lejos se ve resumida, de cerca se ve más detallada)
+
+Plan de producto a un año vista o centrarnos en el primer lanzamiento, saber qué funcionalidad vamos a meter y ver lo que entrar en el primer y segundo sprint.
+
 Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/)
