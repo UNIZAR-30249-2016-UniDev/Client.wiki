@@ -26,3 +26,10 @@ Las funcionalidades con las que contará el sistema serán:
 * Botón para saber la temperatura global por edificio.
 * Apagar las luces si no hay nadie en una habitación en un marco de tiempo (timeout).
 * Modificar el menú de los comedores de los edificios.
+
+## Reunión del día 18-02-2016
+### Gestión del pryecto
+* Jorge Martínez será el dueño del producto
+* Cristina Lahz se encargará del envío de las hojas de esfuerzo
+
+### Aplicación
