@@ -28,8 +28,9 @@ Las funcionalidades con las que contará el sistema serán:
 * Modificar el menú de los comedores de los edificios.
 
 ## Reunión del día 18-02-2016
-### Gestión del pryecto
+### Gestión del proyecto
 * Jorge Martínez será el dueño del producto
 * Cristina Lahz se encargará del envío de las hojas de esfuerzo
 
 ### Aplicación
+Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/)
