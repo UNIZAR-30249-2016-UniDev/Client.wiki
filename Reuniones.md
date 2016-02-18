@@ -44,4 +44,9 @@ Las funcionalidades con las que contará el sistema serán:
 
 Plan de producto a un año vista o centrarnos en el primer lanzamiento, saber qué funcionalidad vamos a meter y ver lo que entrar en el primer y segundo sprint.
 
-Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/)
+#### Pila de alto nivel
+* Mostrar mapa global (el mapa de Google): geolocalizado y centrado en el campus. Se puede escalar con distintos niveles de zoom. Para cierto nivel de detalle las acciones se realizan sobre edificios, secciones o habitaciones concretas (apagar luces, etc)
+* Superponer mapas de edificios: integrar el mapa interior dentro del mapa global
+* Simular sensores: simular los sensores (no pintar)
+
+Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/), [mazemap.com](mazemap.com)
