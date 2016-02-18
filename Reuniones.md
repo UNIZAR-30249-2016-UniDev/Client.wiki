@@ -46,9 +46,10 @@ Plan de producto a un año vista o centrarnos en el primer lanzamiento, saber qu
 
 #### Pila de alto nivel
 * Mostrar mapa global (el mapa de Google): geolocalizado y centrado en el campus.
-* Superponer mapas de edificios: integrar el mapa interior dentro del mapa global. Se puede escalar con distintos niveles de zoom. Para cierto nivel de detalle las acciones se realizan sobre edificios, secciones o habitaciones concretas (apagar luces, etc). Qué cosas se muestran a qué nivel de escala, etc. Implementar funcionalidad de las plantas. A su vez: Crear el mapa, Interacción con el mapa
+* Superponer mapas de edificios: integrar el mapa interior dentro del mapa global. Se puede escalar con distintos niveles de zoom. Para cierto nivel de detalle las acciones se realizan sobre edificios, secciones o habitaciones concretas (apagar luces, etc). Qué cosas se muestran a qué nivel de escala, etc. Implementar funcionalidad de las plantas. A su vez: Crear el mapa, localización de espacios/puntos (localizar lugares, incluyendo puertas, aulas...), Interacción con el mapa
 * Simular sensores: simular los sensores (no pintar). Sensores booleanos y enteros (asociados a espacios y asociados a un punto).
 * Capas de información: como delimitar habitaciones, etc. No incluye la funcionalidad de abrir/cerrar puertas... 
 * Capas interactivas: para abrir/cerrar puertas, etc... Incluye los botones de cerrar todo, etc.
+* Buscador: buscador de lugares (habitaciones, despachos, aulas...) dentro de los edificios. Incluye hacer zoom de forma automática hasta el nivel de zoom en el que se ve el lugar buscado.
 
 Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/), [mazemap.com](mazemap.com)
