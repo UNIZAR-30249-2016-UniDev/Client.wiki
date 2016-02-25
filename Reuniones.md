@@ -53,3 +53,13 @@ Plan de producto a un año vista o centrarnos en el primer lanzamiento, saber qu
 * Buscador: buscador de lugares (habitaciones, despachos, aulas...) dentro de los edificios. Incluye hacer zoom de forma automática hasta el nivel de zoom en el que se ve el lugar buscado.
 
 Referencias: [zaragoza.es](http://www.zaragoza.es/sedeelectronica/), [mazemap.com](mazemap.com)
+
+## Reunión del día 25-02-2016
+
+Se ha decidido que en el primer sprint se realizarán las siguientes tareas: mostrar el mapa global; superponer el mapa de edificios (poder subir/bajar plantas, diferente detalle en diferente zoom); simular sensores (puerta, presencia, temperatura); capas de información (superponer capas -> presencia, temperatura, puertas); capas interactivas (puertas, temperatura).
+
+También se ha decidido que la capa interactiva se implementará como una lista de switches, sliders... Es decir, como una nueva pantalla a la que se pasa pinchando en una estancia, sección o edificio.
+
+La aplicación tendrá una pantalla con tres botones (Ada Byron, Torres Quevedo y Betancourt) como pantalla inicial. Una vez pasemos a la pantalla del mapa, centrado sobre uno de los tres edificios, se podrá navegar por el mapa libremente, sin tener que regresar a la pantalla inicial.
+
+* Duración de la reunión: 1h.
