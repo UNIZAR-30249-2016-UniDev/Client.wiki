@@ -48,7 +48,7 @@ Creamos un archivo dentro de **tests/e2e-tests** con el nombre que queramos, **p
 
 Pueden verse tutorial y ejemplos aquí: http://angular.github.io/protractor/#/tutorial
 
-*Para buscar los nombres de los elementos de la GUI podemos usar **Elementor** https://github.com/andresdominguez/elementor [De momento, yo he ido añadiendo ids a los elementos que me hacían falta]
+Para buscar los nombres de los elementos de la GUI podemos usar **Elementor** https://github.com/andresdominguez/elementor [De momento, yo he ido añadiendo ids a los elementos que me hacían falta, no he usado nada de elementor]
 
 ## Lanzar los test
 
