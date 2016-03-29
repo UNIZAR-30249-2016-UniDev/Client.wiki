@@ -14,7 +14,7 @@ Usaremos **Protractor** para realizar test end 2 end a través de la GUI disponi
 
 A continuación creamos un archivo de configuración **e2e-tests.conf.js**
 
-```json
+```
 exports.config = {  
 capabilities: {
         'browserName': 'chrome',
