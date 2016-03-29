@@ -5,11 +5,15 @@ Usaremos **Protractor** para realizar test end 2 end a través de la GUI disponi
 ## Instalación
 
 `$ npm install -g protractor`
+
 `$ webdriver-manager update`
 
 ## Configuración
 
+Esta parte ya la he configurado yo. No hace falta volver a hacerla
+
 `$ mkdir -p tests/e2e-tests`
+
 `$ cd tests`
 
 A continuación creamos un archivo de configuración **e2e-tests.conf.js**
@@ -40,11 +44,11 @@ capabilities: {
 
 ## Creando los test
 
-Creamos un archivo dentro de **tests/e2e-tests** con nombre **prueba.tests.js** en el que se escribirán los test con Protractor.
+Creamos un archivo dentro de **tests/e2e-tests** con el nombre que queramos, **prueba.tests.js** por ejemplo, en el que se escribirán los test de Protractor.
 
 Pueden verse tutorial y ejemplos aquí: http://angular.github.io/protractor/#/tutorial
 
-Para buscar los nombres de los elementos de la GUI podemos usar **Elementor** https://github.com/andresdominguez/elementor
+*Para buscar los nombres de los elementos de la GUI podemos usar **Elementor** https://github.com/andresdominguez/elementor [De momento, yo he ido añadiendo ids a los elementos que me hacían falta]
 
 ## Lanzar los test
 
