@@ -17,7 +17,7 @@ Abrimos la carpeta de la app y instalamos las dependencias. (Se nos creará una 
 
 ## Ejecución de cobertura
 
-He cambiado el archivo de configuración de los test de Protractor, así solamente hace falta volver a ejecutar los test
+He cambiado el archivo de configuración de los test de Protractor, así solamente hace falta volver a ejecutar los test. (Acordaros de tener _ionic serve_ corriendo)
 
 `$ cd tests`
 
