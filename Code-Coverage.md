@@ -8,13 +8,13 @@ Aqui otro ejemplo: http://www.jujens.eu/posts/en/2015/Sep/25/code-coverage-istan
 
 Abrimos la carpeta de la app y instalamos las dependencias. (Se nos creará una carpeta llamada node_modules)
 
-> $ cd SmartCampus
-> $ npm install istanbul
-> $ npm install q
+`$ cd SmartCampus`
+`$ npm install istanbul`
+`$ npm install q`
 
 ## Ejecución de cobertura
 
 He cambiado el archivo de configuración de los test de Protractor, así solamente hace falta volver a ejecutar los test
 
-> $ cd tests
-> $ protractor e2e-tests.conf.js
+`$ cd tests`
+`$ protractor e2e-tests.conf.js`
