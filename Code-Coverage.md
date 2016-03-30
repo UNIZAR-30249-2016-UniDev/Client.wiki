@@ -22,3 +22,5 @@ He cambiado el archivo de configuración de los test de Protractor, así solamen
 `$ cd tests`
 
 `$ protractor e2e-tests.conf.js`
+
+Dentro de la carpeta **"tests"** se nos habrá creado una carpeta llamada **"results"** con el resultado de los tests
