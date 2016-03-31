@@ -15,6 +15,10 @@ Ahora instalamos las dependencias con npm con el siguiente comando:
 
 Esto instalará todas las dependencia del archivo **package.json** _[gulp, gulp-clean, gulp-instanbul, istanbul, protractor y q]_ en la carpeta **node_modules**.
 
+Actualizamos los drivers de selenium con este comando, para corregir un error que nos saldría más adelante:
+
+`$ ./node_modules/protractor/bin/webdriver-manager update`
+
 ## Lanzamiento tests automáticos
 
 Ahora que tenemos las dependencias instaladas, lanzamos el script de tests con el siguiente comando [Acordaros de lanzar primero **ionic serve -b** en otra terminal!!]:
@@ -22,10 +26,6 @@ Ahora que tenemos las dependencias instaladas, lanzamos el script de tests con e
 `$ npm run test`
 
 Esto ejecutará el comando con dicho nombre que hay dentro del archivo **package.json**. En este caso ejecutará _"protractor tests/e2e-tests.conf.js"_ , esto lanzará la app en Chrome, y ejecutará todos los tests que hay dentro de la carpeta **tests/e2e-tests** y nos indicará si hay fallos o no.
-
-Si nos da problemas de **selenium**, podemos arreglarlo con el siguiente comando:
-
-`$ ./node_modules/protractor/bin/webdriver-manager update`
 
 ## Lanzamiento de tests con cobertura
 
